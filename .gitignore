@@ -1,0 +1,12 @@
+node_modules
+.next
+data
+.env.local
+next-env.d.ts
+
+backups/
+tsconfig.tsbuildinfo
+
+*.before-*
+*.backup
+*.tsbuildinfo
